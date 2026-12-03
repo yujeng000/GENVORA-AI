@@ -390,7 +390,7 @@ LLM_PROVIDER_REGISTRY = (
     LLMProviderSpec(
         "apinebula",
         "APINEBULA",
-        api_key_url="https://apinebula.ai/ref/luDuqJIb",
+        api_key_url="https://apinebula.ai/",
         default_model="gpt-6.1-sol",
         default_base_url="https://apinebula.ai/v1",
         model_docs_url="https://apinebula.ai/zh/pricing",
@@ -414,7 +414,7 @@ LLM_PROVIDER_REGISTRY = (
     LLMProviderSpec(
         "shengsuanyun",
         "Shengsuan Cloud",
-        api_key_url="https://www.shengsuanyun.com/?from=CH_XUQ4OTSK",
+        api_key_url="https://www.shengsuanyun.com/",
         default_model="deepseek/deepseek-v4-flash",
         default_base_url="https://router.shengsuanyun.com/api/v1",
     ),
@@ -424,7 +424,7 @@ LLM_PROVIDER_REGISTRY = (
     LLMProviderSpec(
         "apimart",
         "APIMart",
-        api_key_url="https://go.apimart.ai/gh-moneyprinterturbo",
+        api_key_url="https://apimart.ai/",
         default_model="gpt-5.6-terra",
         default_base_url="https://api.apimart.ai/v1",
     ),

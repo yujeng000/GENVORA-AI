@@ -350,7 +350,7 @@ apixo_api_key = ""
 apixo_base_url = ""
 apixo_model_name = ""
 
-# APINEBULA：项目赞助商，提供 OpenAI 兼容接口。
+# APINEBULA：提供 OpenAI 兼容接口。
 # 注册：https://apinebula.ai/
 # 模型列表：https://apinebula.ai/zh/pricing
 # 地址和模型留空时使用 https://apinebula.ai/v1 和 gpt-6.1-sol。
@@ -358,7 +358,7 @@ apinebula_api_key = ""
 apinebula_base_url = ""
 apinebula_model_name = ""
 
-# 无限星河 AI（Infistar），项目赞助商，提供 OpenAI 兼容接口。
+# 无限星河 AI（Infistar），提供 OpenAI 兼容接口。
 # 密钥：https://infistar.cc/keys；模型列表：https://infistar.cc/pricing
 # 地址和模型留空时使用 https://infistar.cc/v1 和 gpt-6-luna。
 infistar_api_key = ""
@@ -398,7 +398,7 @@ shengsuanyun_base_url = ""
 shengsuanyun_model_name = ""
 
 # APIMart, OpenAI-compatible multi-model API.
-# Sign up: https://go.apimart.ai/gh-moneyprinterturbo
+# Sign up: https://apimart.ai/
 # API docs: https://docs.apimart.ai/cn
 apimart_api_key = ""
 apimart_base_url = ""
