@@ -697,7 +697,7 @@ listen_port = _cfg.get("listen_port", 8080)
 project_name = _cfg.get("project_name", "MoneyPrinterTurbo")
 project_description = _cfg.get(
     "project_description",
-    "<a href='https://github.com/harry0703/MoneyPrinterTurbo'>https://github.com/harry0703/MoneyPrinterTurbo</a>",
+    "<a href='https://github.com/yujeng000/GENVORA-AI'>https://github.com/yujeng000/GENVORA-AI</a>",
 )
 project_version = _cfg.get("project_version", __version__)
 reload_debug = False
