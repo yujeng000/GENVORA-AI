@@ -496,10 +496,7 @@ LLM_PROVIDER_REGISTRY = (
     LLMProviderSpec(
         "fluxionai",
         "Fluxion AI",
-        api_key_url=(
-            "https://fluxionai.space/register?source=github"
-            "&campaign=moneyprinterturbo&promo=MONEYPRINTERTURBO"
-        ),
+        api_key_url="https://fluxionai.space/register",
         default_model="gpt-5.5",
         default_base_url="https://fluxionai.space/v1",
         model_docs_url="https://fluxionai.space/model-plaza",

@@ -545,7 +545,7 @@
     "Confirm Volcano Engine Seedance Charge Required": "请确认火山引擎 Seedance 生成费用后再生成视频。",
     "Metaso MiniMax H3": "秘塔 · MiniMax H3",
     "Metaso MiniMax H3 Help": "通过秘塔代理的 MiniMax H3 V2 接口，按脚本关键词生成全新视频素材。每段素材都会创建一个付费异步任务。",
-    "Metaso MiniMax API Key": "秘塔 MiniMax API Key（[专属链接获取](https://metaso.cn/minimax-h3/)）",
+    "Metaso MiniMax API Key": "秘塔 MiniMax API Key（[获取密钥](https://metaso.cn/minimax-h3/)）",
     "Metaso MiniMax API Key Help": "请在秘塔官网注册并获取独立 API Key。该凭据不能与 MiniMax 大模型 API Key 混用。",
     "Metaso MiniMax Base URL": "秘塔 MiniMax Base URL",
     "Metaso MiniMax Resolution": "秘塔 MiniMax 分辨率",
