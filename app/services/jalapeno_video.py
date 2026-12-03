@@ -10,7 +10,7 @@ from app.models.schema import VideoAspect
 from app.services import volcengine_seedance as seedance
 
 
-CAMPAIGN_URL = "https://www.jalapeno-cloud.ai/MoneyPrinterTurbo"
+CAMPAIGN_URL = "https://www.jalapeno-cloud.ai/"
 MODELS_URL = "https://www.jalapeno-cloud.ai/models"
 DEFAULT_BASE_URL = "https://api.jalapeno-cloud.ai/api/v3"
 DEFAULT_MODEL = "Doubao-Seedance-2-5-260628"
