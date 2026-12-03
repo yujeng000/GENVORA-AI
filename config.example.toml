@@ -269,7 +269,7 @@ useapi_run_timeout = 1800
 useapi_image_model = "nano-banana-2-lite"
 
 # Metaso proxies the MiniMax H3 V2 asynchronous video API. Register and obtain
-# an independent API key through https://metaso.cn/minimax-h3/?s=MPT. Its mk-*
+# an independent API key through https://metaso.cn/minimax-h3/. Its mk-*
 # key belongs to a separate credential system and must not reuse the MiniMax LLM key.
 # When this value is empty, METASO_MINIMAX_API_KEY is used. Generation is billed
 # per submitted clip; the WebUI and CLI require explicit charge confirmation.
@@ -337,7 +337,7 @@ sonilo_timeout = 600
 llm_provider = "moonshot"
 
 # Kimi / Moonshot AI
-# API key: https://platform.kimi.com?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo
+# API key: https://platform.kimi.com
 moonshot_api_key = ""
 moonshot_base_url = ""
 moonshot_model_name = ""
@@ -351,7 +351,7 @@ apixo_base_url = ""
 apixo_model_name = ""
 
 # APINEBULA：项目赞助商，提供 OpenAI 兼容接口。
-# 注册：https://apinebula.ai/ref/luDuqJIb；充值时使用 MPT 优惠码享九折。
+# 注册：https://apinebula.ai/
 # 模型列表：https://apinebula.ai/zh/pricing
 # 地址和模型留空时使用 https://apinebula.ai/v1 和 gpt-6.1-sol。
 apinebula_api_key = ""
@@ -462,8 +462,8 @@ empiriolabs_base_url = ""
 empiriolabs_model_name = ""
 
 # Runcrate, a GPU cloud with an OpenAI-compatible API for open models.
-# API key: https://www.runcrate.ai/dashboard/api-keys?utm_source=MoneyPrinterTurbo&utm_medium=directory&utm_campaign=gpu_pricing
-# Model list: https://www.runcrate.ai/inference/pricing?utm_source=MoneyPrinterTurbo&utm_medium=directory&utm_campaign=gpu_pricing
+# API key: https://www.runcrate.ai/dashboard/api-keys
+# Model list: https://www.runcrate.ai/inference/pricing
 runcrate_api_key = ""
 runcrate_base_url = ""
 runcrate_model_name = ""

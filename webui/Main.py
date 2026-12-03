@@ -136,7 +136,6 @@ VOICE_MODE_TTS = "tts"
 VOICE_MODE_UPLOAD = "upload"
 VOICE_MODE_NONE = "none"
 LOOMLOOM_MAX_POLL_FAILURES = 5
-AIGEI_WEBUI_UTM = "utm_source=webui&utm_medium=sponsorship&utm_campaign=moneyprinterturbo"
 # WebUI 按素材能力分组展示视频来源，但底层仍保存原有 video_source 值。
 # AI 视频组与设置页共用同一业务顺序：合作服务商优先，并按秘塔、OFox、胜算云、
 # 火山引擎、无限星河排列；其余服务随后展示。这样两个入口的顺序一致，同时
@@ -3655,10 +3654,10 @@ def _render_material_provider_settings(provider):
     if provider == "aigei":
         label = tr("Aigei API Key")
         api_key_link = tr("Aigei API Key Link").format(
-            url=f"https://www.aigei.com/open/console/apikey?{AIGEI_WEBUI_UTM}&utm_content=api_key",
+            url="https://www.aigei.com/open/console/apikey",
         )
         asset_library_link = tr("Aigei Asset Library Link").format(
-            url=f"https://www.aigei.com/?{AIGEI_WEBUI_UTM}&utm_content=asset_library",
+            url="https://www.aigei.com/",
         )
         with st.container(gap=None):
             st.markdown(f"{label} · {api_key_link} · {asset_library_link}")
