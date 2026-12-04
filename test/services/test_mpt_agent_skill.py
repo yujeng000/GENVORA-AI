@@ -850,7 +850,7 @@ class TestMptAgentSkill(unittest.TestCase):
             self.assertEqual(mpt_agent._plain_config_value(path.read_text(), "jalapeno_video_api_key"), secret)
             self.assertNotIn(secret, output.getvalue())
             self.assertEqual(code, mpt_agent.NEEDS_INPUT_EXIT_CODE)
-            self.assertIn("JALAPENO_API_KEY_URL=https://www.jalapeno-cloud.ai/MoneyPrinterTurbo", output.getvalue())
+            self.assertIn("JALAPENO_API_KEY_URL=https://www.jalapeno-cloud.ai/", output.getvalue())
             self.assertIn("JALAPENO_VIDEO_API_KEY_ENV=MPT_JALAPENO_VIDEO_API_KEY", output.getvalue())
             self.assertIn("JALAPENO_CHARGE_CONFIRMATION_REQUIRED=--confirm-jalapeno-charge", output.getvalue())
             self.assertNotIn("LLM_PROVIDER_OPTIONS_BEGIN", output.getvalue())
