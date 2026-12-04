@@ -52,13 +52,9 @@ VOLCENGINE_ARK_API_KEY_URL = (
 )
 OFOX_API_KEY_URL = "https://ofox.ai"
 MUAPI_API_KEY_URL = "https://muapi.ai"
-USEAPI_TOKEN_URL = (
-    "https://useapi.net/docs/start-here/setup-useapi"
-    "?utm_source=moneyprinterturbo&utm_medium=referral"
-    "&utm_campaign=mpt-integration"
-)
+USEAPI_TOKEN_URL = "https://useapi.net/docs/start-here/setup-useapi"
 INFISTAR_VIDEO_API_KEY_URL = "https://infistar.cc/keys"
-JALAPENO_API_KEY_URL = "https://www.jalapeno-cloud.ai/MoneyPrinterTurbo"
+JALAPENO_API_KEY_URL = "https://www.jalapeno-cloud.ai/"
 PEXELS_API_KEY_URL = "https://www.pexels.com/api/"
 PEXELS_VALIDATION_URL = "https://api.pexels.com/v1/collections?per_page=1"
 PEXELS_API_KEY_HELP_URL = (
@@ -71,14 +67,14 @@ PEXELS_API_KEY_HELP_URL = (
 RECOMMENDED_LLM_PROVIDERS = {
     "moonshot": (
         "Kimi / Moonshot AI",
-        "https://platform.kimi.com?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo",
+        "https://platform.kimi.com",
     ),
     "openai": ("OpenAI", "https://platform.openai.com/api-keys"),
     "gemini": ("Google Gemini", "https://aistudio.google.com/app/apikey"),
     "deepseek": ("DeepSeek", "https://platform.deepseek.com/api_keys"),
     "volcengine": (
         "ByteDance VolcEngine Ark / Doubao",
-        "https://www.volcengine.com/activity/ai618?utm_source=MoneyPrinterTurbo",
+        "https://console.volcengine.com/ark/region:ark+cn-beijing/apikey",
     ),
     "minimax": ("MiniMax", "https://platform.minimax.io/"),
     "mimo": (
