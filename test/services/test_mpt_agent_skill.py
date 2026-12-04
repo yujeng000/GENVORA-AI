@@ -1072,7 +1072,7 @@ class TestMptAgentSkill(unittest.TestCase):
         text = output.getvalue()
         self.assertEqual(code, mpt_agent.NEEDS_INPUT_EXIT_CODE)
         self.assertIn(f"USEAPI_TOKEN_URL={mpt_agent.USEAPI_TOKEN_URL}", text)
-        self.assertIn("utm_source=moneyprinterturbo", mpt_agent.USEAPI_TOKEN_URL)
+        self.assertEqual("https://useapi.net/docs/start-here/setup-useapi", mpt_agent.USEAPI_TOKEN_URL)
         self.assertIn("USEAPI_TOKEN_ENV=MPT_USEAPI_TOKEN", text)
         self.assertIn(
             "USEAPI_CHARGE_CONFIRMATION_REQUIRED=--confirm-useapi-charge", text

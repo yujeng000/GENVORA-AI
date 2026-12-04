@@ -127,7 +127,7 @@ def test_infistar_settings_defaults_and_custom_configuration():
         )
         assert app_config["infistar_base_url"] == ""
         assert app_config["infistar_model_name"] == ""
-        assert any("项目赞助商" in str(item.value) for item in app.info)
+        assert any("Infistar 提供 OpenAI 兼容接口" in str(item.value) for item in app.info)
 
         _widget_by_key(app.text_input, "infistar_api_key_input").set_value(
             "test-ui-key"
@@ -188,11 +188,11 @@ def test_kimi_platform_selection_keeps_endpoint_configuration_consistent():
         assert app_config["moonshot_base_url"] == "https://api.moonshot.ai/v1"
         global_tips = "\n".join(str(item.value) for item in app.info)
         assert (
-            "https://platform.kimi.ai?track_id=track-9e3b711aa2594e378f6fe5b8de718a76&aff=moneyprinterturbo"
+            "https://platform.kimi.ai"
             in global_tips
         )
         assert (
-            "https://platform.kimi.ai/docs/models?track_id=track-9e3b711aa2594e378f6fe5b8de718a76&aff=moneyprinterturbo"
+            "https://platform.kimi.ai/docs/models"
             in global_tips
         )
         assert "offer ends December 31, 2026" in global_tips
@@ -208,11 +208,11 @@ def test_kimi_platform_selection_keeps_endpoint_configuration_consistent():
         assert app_config["moonshot_base_url"] == ""
         china_tips = "\n".join(str(item.value) for item in app.info)
         assert (
-            "https://platform.kimi.com?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo"
+            "https://platform.kimi.com"
             in china_tips
         )
         assert (
-            "https://platform.kimi.com/docs/models?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo"
+            "https://platform.kimi.com/docs/models"
             in china_tips
         )
 

@@ -273,12 +273,7 @@ def test_aigei_settings_displays_two_tracked_links_on_the_key_label_line(
         ):
             url = links[label]
             assert (url.scheme, url.netloc, url.path) == ("https", "www.aigei.com", path)
-            assert parse_qs(url.query) == {
-                "utm_source": ["webui"],
-                "utm_medium": ["sponsorship"],
-                "utm_campaign": ["moneyprinterturbo"],
-                "utm_content": [content],
-            }
+            assert url.query == ""
 
 
 def test_changing_aigei_key_resets_charge_confirmation():

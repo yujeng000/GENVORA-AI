@@ -654,11 +654,11 @@ class TestLiteLLMProvider(unittest.TestCase):
         self.assertTrue(runcrate.requires_api_key)
         self.assertEqual(
             runcrate.api_key_url,
-            "https://www.runcrate.ai/dashboard/api-keys?utm_source=MoneyPrinterTurbo&utm_medium=directory&utm_campaign=gpu_pricing",
+            "https://www.runcrate.ai/dashboard/api-keys",
         )
         self.assertEqual(
             runcrate.model_docs_url,
-            "https://www.runcrate.ai/inference/pricing?utm_source=MoneyPrinterTurbo&utm_medium=directory&utm_campaign=gpu_pricing",
+            "https://www.runcrate.ai/inference/pricing",
         )
         cloudgpu = get_llm_provider("cloudgpu")
         self.assertEqual(cloudgpu.default_model, "deepseek-v4-flash")
@@ -848,7 +848,7 @@ class TestLiteLLMProvider(unittest.TestCase):
         shengsuanyun = get_llm_provider("shengsuanyun")
         self.assertEqual(
             shengsuanyun.api_key_url,
-            "https://www.shengsuanyun.com/?from=CH_XUQ4OTSK",
+            "https://www.shengsuanyun.com/",
         )
         self.assertEqual(
             shengsuanyun.default_model,
@@ -857,7 +857,7 @@ class TestLiteLLMProvider(unittest.TestCase):
         apimart = get_llm_provider("apimart")
         self.assertEqual(
             apimart.api_key_url,
-            "https://go.apimart.ai/gh-moneyprinterturbo",
+            "https://apimart.ai/",
         )
         self.assertEqual(apimart.default_model, "gpt-5.6-terra")
         self.assertEqual(apimart.default_base_url, "https://api.apimart.ai/v1")
@@ -985,7 +985,7 @@ class TestLiteLLMProvider(unittest.TestCase):
         ]["llm_provider_tips.moonshot"]
         self.assertIn("推荐理由：", zh_kimi_tips)
         self.assertIn("视频创作链路匹配", zh_kimi_tips)
-        self.assertIn("活动截至 2026 年 12 月 31 日", zh_kimi_tips)
+        self.assertNotIn("活动截至", zh_kimi_tips)
         en_kimi_tips = json.loads((i18n_dir / "en.json").read_text(encoding="utf-8"))[
             "Translation"
         ]["llm_provider_tips.moonshot"]

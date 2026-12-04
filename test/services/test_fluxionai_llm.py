@@ -133,6 +133,6 @@ def test_fluxionai_registry_metadata():
     assert provider.requires_api_key
     assert (
         provider.api_key_url
-        == "https://fluxionai.space/register?source=github&campaign=moneyprinterturbo&promo=MONEYPRINTERTURBO"
+        == "https://fluxionai.space/register"
     )
     assert provider.model_docs_url == "https://fluxionai.space/model-plaza"
