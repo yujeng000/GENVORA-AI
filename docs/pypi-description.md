@@ -1,14 +1,13 @@
-# MoneyPrinterTurbo — Official Python Package
+# GENVORA-AI
 
-**mpt is the official Python distribution of
-[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), maintained by
-[harry0703](https://pypi.org/user/harry0703/).**
+GENVORA-AI is a fork of [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
+by Harry (MIT License). It is developed separately and is not published on PyPI.
 
-Install the official package with **`python -m pip install mpt`**.
-The separately named `MoneyPrinterTurbo` package on PyPI is a third-party
-distribution and is not maintained by this project.
+Do not install the `mpt` package from PyPI to get this project: that package is
+the original author's distribution of MoneyPrinterTurbo, not GENVORA-AI. Run
+GENVORA-AI from source; see the project README for instructions.
 
-MoneyPrinterTurbo generates short videos from a topic or a prepared script.
+GENVORA-AI generates short videos from a topic or a prepared script.
 It combines local or online materials, voice narration, subtitles, and background
 music. Use the WebUI interactively or run the same video pipeline from the CLI.
 
