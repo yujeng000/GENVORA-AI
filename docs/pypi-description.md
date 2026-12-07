@@ -70,6 +70,6 @@ Configuration is stored in `config.toml`; generated videos are under
 `storage/tasks/<task-id>/`. Existing user configuration and resources are preserved
 when the application starts or upgrades.
 
-See the [project documentation](https://github.com/harry0703/MoneyPrinterTurbo)
+See the [project documentation](https://github.com/yujeng000/GENVORA-AI)
 for supported providers and advanced options. Report problems through
-[GitHub Issues](https://github.com/harry0703/MoneyPrinterTurbo/issues).
+[GitHub Issues](https://github.com/yujeng000/GENVORA-AI/issues).
